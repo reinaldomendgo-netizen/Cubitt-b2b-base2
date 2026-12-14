@@ -16,7 +16,7 @@ const CheckoutOverlay: React.FC<CheckoutOverlayProps> = ({ cart, onClose, onConf
 
   const handleWhatsApp = () => {
     const text = `Cubitt B2B Order Request:\n\n${cart.map(i => `${i.product.title} (${i.variant.option1}) - Qty: ${i.quantity} - SKU: ${i.variant.sku}`).join('\n')}\n\nTotal: $${total.toFixed(2)}`;
-    window.open(`https://wa.me/50700000000?text=${encodeURIComponent(text)}`);
+    window.open(`https://wa.me/50767590886?text=${encodeURIComponent(text)}`);
     onConfirm();
   };
 

@@ -66,7 +66,7 @@ const ReviewOrderView: React.FC<ReviewOrderViewProps> = ({
 
   const handleWhatsApp = () => {
     saveToHistory('Pending');
-    window.open(`https://wa.me/50761541129?text=${encodeURIComponent(buildOrderText())}`, '_blank');
+    window.open(`https://wa.me/50767590886?text=${encodeURIComponent(buildOrderText())}`, '_blank');
     onConfirm();
   };
 

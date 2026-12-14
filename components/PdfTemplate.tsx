@@ -37,7 +37,7 @@ const PdfTemplate: React.FC<PdfTemplateProps> = ({
                  <div className="text-[10px] text-gray-500 leading-tight">
                      Kenex Plaza, Avenida Samuel Lewis<br />
                      con Calle 59 de Obarrio<br />
-                     +507 6154-1129
+                     +507 6759-0886
                  </div>
               </div>
               <div className="text-right">
